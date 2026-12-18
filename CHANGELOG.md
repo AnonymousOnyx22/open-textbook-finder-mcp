@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.1.3
+
+- Update dependencies, including the MCP SDK (1.32.3), TypeScript 7.1 and Vitest 5.1.
 
 - When find_older_edition finds no work, the error now names the three closest OpenStax titles and points to find_free_textbook.
 - Requests to Open Library and DOAB now retry up to two times when the service answers with a rate limit or a server error, so a brief outage no longer ends in an error.
